@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@fontsource-variable/georama": "5.3.0",
-    "@fontsource-variable/roboto-mono": "5.3.0",
+    "@fontsource-variable/roboto-mono": "5.3.1",
     "chart.js": "4.6.1"
   },
   "devDependencies": {
